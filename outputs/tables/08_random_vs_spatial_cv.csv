@@ -1,0 +1,4 @@
+model,random_CV_AUC,spatial_CV_AUC,inflation
+LR,0.805,0.79,0.015
+RF,0.968,0.859,0.109
+XGB,0.953,0.859,0.094

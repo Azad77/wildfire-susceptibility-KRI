@@ -1,0 +1,5 @@
+model,AUC_all_2021_2025,AUC_new_locations
+LR,0.709,0.701
+RF,0.803,0.758
+XGB,0.806,0.771
+Fire-history baseline (years burned 2001–2020),0.702,

@@ -1,0 +1,25 @@
+predictor,group,status,VIF_final
+tmax_fs,Climate,selected,4.22
+ppt_annual,Climate,selected,4.25
+slope,Topography,selected,3.54
+dist_road,Human,selected,1.45
+dist_settlement,Human,selected,1.19
+dist_cropland,Human,selected,2.09
+ndvi_spring,Vegetation,selected,3.4
+frac_tree,Vegetation,selected,1.96
+pop_density,Human,selected,1.58
+dist_border,Human,selected,2.56
+elevation,Topography,removed: |r|>0.8 with tmax_fs,
+pdsi_fs,Climate,selected,2.57
+ws_fs,Climate,removed: |r|>0.8 with pdsi_fs,
+northness,Topography,selected,1.13
+eastness,Topography,selected,1.05
+tpi,Topography,selected,1.05
+twi,Topography,removed: |r|>0.8 with slope,
+dist_river,Human,selected,1.13
+dist_main_road,Human,selected,1.75
+frac_grass,Vegetation,selected,2.19
+frac_crop,Vegetation,removed: |r|>0.8 with frac_grass,
+vpd_fs,Climate,removed: |r|>0.8 with tmax_fs,
+cwd_annual,Climate,"removed: |r|>0.8 with tmax_fs, ppt_annual",
+roughness,Topography,removed: |r|>0.8 with slope,

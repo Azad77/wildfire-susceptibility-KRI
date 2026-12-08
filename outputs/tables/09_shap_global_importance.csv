@@ -1,0 +1,18 @@
+rank,predictor,label,group,mean_abs_SHAP,share_pct,direction_rho,direction
+1,ndvi_spring,Spring NDVI,Vegetation,0.9374,19.7001,0.9675,higher → more fire
+2,tmax_fs,Tmax Jun–Sep (°C),Climate,0.7429,15.6126,0.8873,higher → more fire
+3,dist_border,Distance to int. border (km),Human,0.4681,9.8381,0.116,non-monotonic / weak
+4,pdsi_fs,PDSI Jun–Sep,Climate,0.3816,8.0205,0.2479,non-monotonic / weak
+5,slope,Slope (°),Topography,0.3394,7.1326,0.0553,non-monotonic / weak
+6,dist_settlement,Distance to settlement (km),Human,0.3171,6.665,0.9418,higher → more fire
+7,ppt_annual,Annual precipitation (mm),Climate,0.2775,5.8326,0.1338,non-monotonic / weak
+8,pop_density,Population density 5 km (log10),Human,0.2511,5.2777,-0.7974,higher → less fire
+9,frac_tree,Tree cover fraction,Vegetation,0.2126,4.4679,-0.8671,higher → less fire
+10,dist_main_road,Distance to main road (km),Human,0.1743,3.6621,0.6988,higher → more fire
+11,dist_cropland,Distance to cropland (km),Human,0.1594,3.35,-0.3444,higher → less fire
+12,frac_grass,Grassland fraction,Vegetation,0.1469,3.0865,0.2932,non-monotonic / weak
+13,dist_river,Distance to river (km),Human,0.0826,1.7359,0.0799,non-monotonic / weak
+14,dist_road,Distance to road (km),Human,0.0819,1.721,0.8154,higher → more fire
+15,eastness,Eastness,Topography,0.0727,1.5286,-0.7097,higher → less fire
+16,tpi,TPI (m),Topography,0.0566,1.1892,0.5179,higher → more fire
+17,northness,Northness,Topography,0.0561,1.1797,-0.6664,higher → less fire

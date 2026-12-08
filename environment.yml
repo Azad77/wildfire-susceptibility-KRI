@@ -1,0 +1,40 @@
+# Conda environment for the wildfire susceptibility project
+#   conda env create -f environment.yml
+#   conda activate krg-wildfire
+#   python -m ipykernel install --user --name krg-wildfire
+name: krg-wildfire
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=2.0
+  - pandas>=2.2
+  - scipy
+  - geopandas>=1.0
+  - pyogrio
+  - rasterio>=1.4
+  - pyproj
+  - shapely>=2.0
+  - xarray
+  - zarr
+  - dask
+  - fsspec
+  - adlfs
+  - pystac-client
+  - planetary-computer
+  - scikit-learn>=1.5
+  - xgboost>=2.1
+  - shap>=0.46
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - mapclassify
+  - pysheds
+  - numba
+  - pyhdf
+  - paramiko
+  - pyarrow
+  - requests
+  - tabulate
+  - jupyterlab
+  - ipykernel

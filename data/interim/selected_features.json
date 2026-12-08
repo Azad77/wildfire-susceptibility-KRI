@@ -1,0 +1,19 @@
+[
+ "tmax_fs",
+ "ppt_annual",
+ "slope",
+ "dist_road",
+ "dist_settlement",
+ "dist_cropland",
+ "ndvi_spring",
+ "frac_tree",
+ "pop_density",
+ "dist_border",
+ "pdsi_fs",
+ "northness",
+ "eastness",
+ "tpi",
+ "dist_river",
+ "dist_main_road",
+ "frac_grass"
+]

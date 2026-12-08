@@ -1,0 +1,5 @@
+product,tree_area_km2_in_domain,mean_in_WC_grass_cells,r_with_WC_tree
+WorldCover 2021 tree fraction,3716.017,0.069,1.0
+Esri LULC 2021 tree fraction,224.84,0.002,0.393
+Hansen GFC 2000 canopy >=10% fraction,200.1,0.003,0.387
+Hansen GFC 2000 mean canopy cover,65.405,0.001,0.377

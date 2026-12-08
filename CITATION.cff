@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Explainable machine learning for wildfire susceptibility mapping in the Kurdistan Region of Iraq"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/Azad77/wildfire-susceptibility-KRI"
+keywords: [wildfire susceptibility, MCD64A1, XGBoost, SHAP, spatial cross-validation, Kurdistan Region of Iraq]
+authors:
+  - family-names: Rasul
+    given-names: Azad
+    orcid: "https://orcid.org/0000-0001-5141-0577"
+    affiliation: "Salahaddin University-Erbil; Soran University"
+  - family-names: Gaznayee
+    given-names: Heman Abdulkhaleq A.
+    affiliation: "Salahaddin University-Erbil"
+  - family-names: Rasul
+    given-names: Khadijah Muhammed Ali
+    affiliation: "Salahaddin University-Erbil"
+  - family-names: Khatab
+    given-names: Mohammad
+    affiliation: "Salahaddin University-Erbil"

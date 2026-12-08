@@ -1,0 +1,21 @@
+{
+ "best_model": "XGB",
+ "tied_on_spatial_cv": [
+  "RF",
+  "XGB"
+ ],
+ "params": {
+  "LR": {
+   "logisticregression__C": 10
+  },
+  "RF": {
+   "max_features": "sqrt",
+   "min_samples_leaf": 1,
+   "n_estimators": 500
+  },
+  "XGB": {
+   "max_depth": 6,
+   "min_child_weight": 1
+  }
+ }
+}

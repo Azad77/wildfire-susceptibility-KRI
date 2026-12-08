@@ -1,0 +1,5 @@
+group,mean_abs_SHAP,n_predictors,share_pct
+Human,1.535,7,32.25
+Climate,1.402,3,29.466
+Vegetation,1.297,3,27.254
+Topography,0.525,4,11.03

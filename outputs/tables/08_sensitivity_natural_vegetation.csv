@@ -1,0 +1,2 @@
+subset,n_sample,presences,spatialCV_AUC,temporal_AUC,temporal_AUC_full_model
+natural vegetation (crop < 50%),45644,19676,0.854,0.848,0.848

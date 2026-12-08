@@ -1,0 +1,14 @@
+{
+  "title": "Code and data for: Explainable machine learning for wildfire susceptibility mapping in the Kurdistan Region of Iraq",
+  "upload_type": "software",
+  "description": "<p>Reproducible Python workflow (twelve Jupyter notebooks), analysis-ready model inputs, the final XGBoost model, wildfire probability and five-class susceptibility rasters (500 m, EPSG:32638), result tables and figures for the manuscript <em>Explainable machine learning for wildfire susceptibility mapping in the Kurdistan Region of Iraq: integrating climatic, vegetation, topographic and human drivers with SHAP</em> (submitted to Environmental Monitoring and Assessment). Fire inventory: MODIS MCD64A1 v6.1, 2001–2025; validation: nested spatial block cross-validation, 2021–2025 temporal hold-out and VIIRS active fires. Code: MIT licence; data and results: CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Rasul, Azad", "affiliation": "Salahaddin University-Erbil; Soran University", "orcid": "0000-0001-5141-0577"},
+    {"name": "Gaznayee, Heman Abdulkhaleq A.", "affiliation": "Salahaddin University-Erbil"},
+    {"name": "Rasul, Khadijah Muhammed Ali", "affiliation": "Salahaddin University-Erbil"},
+    {"name": "Khatab, Mohammad", "affiliation": "Salahaddin University-Erbil"}
+  ],
+  "keywords": ["wildfire susceptibility", "MCD64A1", "XGBoost", "SHAP", "spatial cross-validation", "VIIRS", "Kurdistan Region of Iraq", "Zagros"],
+  "license": "MIT",
+  "language": "eng"
+}
