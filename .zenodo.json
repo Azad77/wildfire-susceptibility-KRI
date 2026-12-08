@@ -9,6 +9,6 @@
     {"name": "Khatab, Mohammad", "affiliation": "Salahaddin University-Erbil"}
   ],
   "keywords": ["wildfire susceptibility", "MCD64A1", "XGBoost", "SHAP", "spatial cross-validation", "VIIRS", "Kurdistan Region of Iraq", "Zagros"],
-  "license": "MIT",
+  "license": "mit",
   "language": "eng"
 }
