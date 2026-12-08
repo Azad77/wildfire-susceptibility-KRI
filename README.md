@@ -1,12 +1,14 @@
 # Wildfire susceptibility mapping in the Kurdistan Region of Iraq (explainable machine learning)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24966619.svg)](https://doi.org/10.5281/zenodo.24966619)
+
 Code, analysis-ready data and results for the manuscript
 
 > Rasul A, Gaznayee HAA, Rasul KMA, Khatab M. *Explainable machine learning for wildfire susceptibility mapping in the Kurdistan Region of Iraq: integrating climatic, vegetation, topographic and human drivers with SHAP.* Submitted to *Environmental Monitoring and Assessment*.
 
 Department of Forestry, College of Agricultural Engineering Sciences, Salahaddin University-Erbil, Kurdistan Region, Iraq. Contact: Azad Rasul (azad.rasul@soran.edu.iq).
 
-The archived version of this repository has a DOI on Zenodo (see the badge/DOI on the GitHub release page). Please cite it together with the article.
+Archived on Zenodo: version 1.0.0, https://doi.org/10.5281/zenodo.24966619 (all versions: https://doi.org/10.5281/zenodo.24966618). Please cite it together with the article.
 
 ## What is in this repository
 
